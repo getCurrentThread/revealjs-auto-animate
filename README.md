@@ -4,6 +4,18 @@ reveal.js 5.1.0 + Auto-Animate로 발표 자료(HTML 슬라이드 덱)를 만들
 코드 블록이나 카드가 슬라이드를 넘길 때 미끄러지듯 바뀌도록 만드는 방법, 프래그먼트(클릭마다 나오는 요소) 효과 선택,
 모바일 시청을 위한 전환 규칙, 긴 덱을 장면 파일로 나눠 빌드하는 방법, 그리고 렌더 기반 검증 스크립트를 담고 있습니다.
 
+## 예시
+
+같은 `data-id`를 가진 요소가 다음 슬라이드에서 위치, 크기, 색을 바꾸며 이어지는 전환입니다.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/card-morph.gif" width="300" alt="카드 3장이 격자로 재배치되고 한 장으로 커지는 전환"><br>카드 재배치 → 한 장으로 확대</td>
+    <td align="center"><img src="docs/orbit-morph.gif" width="300" alt="원형 오브가 크기와 모양을 바꾸며 이동하는 전환"><br>오브 크기·모양 모핑</td>
+    <td align="center"><img src="docs/bar-morph.gif" width="300" alt="막대 6개의 높이가 오름차순, 내림차순, 무작위로 바뀌는 전환"><br>막대 차트 재배열</td>
+  </tr>
+</table>
+
 ## 구성
 
 | 경로 | 내용 |
@@ -16,6 +28,7 @@ reveal.js 5.1.0 + Auto-Animate로 발표 자료(HTML 슬라이드 덱)를 만들
 | `scripts/deck_build.py` | 장면 파일을 한 파일 덱으로 합치고 `slides/summary.md` 생성 |
 | `scripts/aa-probe.js` | 슬라이드 쌍마다 Auto-Animate가 실행되고 `data-id`가 짝지어졌는지 확인 (Playwright 필요) |
 | `scripts/aa-frames.js` | 프래그먼트를 한 번씩 넘기며 전환 중간 프레임을 캡처 (Playwright 필요) |
+| `docs/*.gif` | 위 예시 전환 애니메이션 |
 
 ## 사용 방법
 
